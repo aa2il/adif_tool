@@ -121,7 +121,7 @@ class PARAMS:
         #print('fname 2=',fname)
         if fname==None:
 
-            flist = [MY_CALL+'*.adif','W6A*.adif','wsjtx_log.adi','wsjtx_log_FT991a.adi','wsjtx_log_IC9700.adi','sats.adif']
+            flist = [MY_CALL+'*.adif','N6W*.adif','W6A*.adif','wsjtx_log.adi','wsjtx_log_FT991a.adi','wsjtx_log_IC9700.adi','sats.adif']
             #flist = [MY_CALL+'*.adif','W6A*.adif','wsjtx_log.adi','wsjtx_log_FT991a.adi','wsjtx_log_IC9700.adi','sats.adif',
             #         ,'sprint.adif','*2024*.adif','wsjt_contest_log.adif','wsjtx_log_991a.adi','wsjtx_log_9700.adi'
             flist = ['*.adif','*.adi']
